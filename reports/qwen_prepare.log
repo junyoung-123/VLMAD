@@ -1,0 +1,53 @@
+AVAILABLE [('Qwen3VL-2B-Instruct-F16.gguf', 3447350304), ('Qwen3VL-2B-Instruct-Q4_K_M.gguf', 1107409952), ('Qwen3VL-2B-Instruct-Q8_0.gguf', 1834427424), ('mmproj-Qwen3VL-2B-Instruct-F16.gguf', 819394848), ('mmproj-Qwen3VL-2B-Instruct-Q8_0.gguf', 445053216)]
+DOWNLOAD Qwen3VL-2B-Instruct-Q4_K_M.gguf 562036736 / 1107409952
+SAVED /home/sequororin/nano_app/models/qwen3_vl_2b/Qwen3VL-2B-Instruct-Q4_K_M.gguf 1107409952
+DOWNLOAD mmproj-Qwen3VL-2B-Instruct-F16.gguf 603979776 / 819394848
+SAVED /home/sequororin/nano_app/models/qwen3_vl_2b/mmproj-Qwen3VL-2B-Instruct-F16.gguf 819394848
+Cloning into '/home/sequororin/nano_app/runtime/llama_qwen3'...
+Updating files:  57% (2291/4015)
+Updating files:  58% (2329/4015)
+Updating files:  59% (2369/4015)
+Updating files:  60% (2409/4015)
+Updating files:  61% (2450/4015)
+Updating files:  62% (2490/4015)
+Updating files:  63% (2530/4015)
+Updating files:  64% (2570/4015)
+Updating files:  65% (2610/4015)
+Updating files:  66% (2650/4015)
+Updating files:  67% (2691/4015)
+Updating files:  68% (2731/4015)
+Updating files:  69% (2771/4015)
+Updating files:  70% (2811/4015)
+Updating files:  71% (2851/4015)
+Updating files:  72% (2891/4015)
+Updating files:  73% (2931/4015)
+Updating files:  74% (2972/4015)
+Updating files:  75% (3012/4015)
+Updating files:  76% (3052/4015)
+Updating files:  77% (3092/4015)
+Updating files:  78% (3132/4015)
+Updating files:  79% (3172/4015)
+Updating files:  80% (3212/4015)
+Updating files:  81% (3253/4015)
+Updating files:  82% (3293/4015)
+Updating files:  83% (3333/4015)
+Updating files:  84% (3373/4015)
+Updating files:  85% (3413/4015)
+Updating files:  86% (3453/4015)
+Updating files:  87% (3494/4015)
+Updating files:  88% (3534/4015)
+Updating files:  89% (3574/4015)
+Updating files:  90% (3614/4015)
+Updating files:  91% (3654/4015)
+Updating files:  92% (3694/4015)
+Updating files:  93% (3734/4015)
+Updating files:  94% (3775/4015)
+Updating files:  95% (3815/4015)
+Updating files:  96% (3855/4015)
+Updating files:  97% (3895/4015)
+Updating files:  98% (3935/4015)
+Updating files:  99% (3975/4015)
+Updating files: 100% (4015/4015)
+Updating files: 100% (4015/4015), done.
+LLAMA_COMMIT 785322d17f2d51e5185cf996a1f4e46d87640841
+

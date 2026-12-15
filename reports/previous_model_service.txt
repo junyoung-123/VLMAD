@@ -1,0 +1,49 @@
+# /home/sequororin/.config/systemd/user/nano-vlm.service
+[Unit]
+Description=Nano local SmolVLM 500M Q8 (no robot control)
+[Service]
+StandardOutput=append:%h/nano_app/nano-vlm.log
+StandardError=append:%h/nano_app/nano-vlm.log
+ExecStart=%h/nano_app/runtime/llama.cpp/build/bin/llama-server -m %h/nano_app/models/SmolVLM-500M-Instruct-Q8_0.gguf --mmproj %h/nano_app/models/mmproj-SmolVLM-500M-Instruct-Q8_0.gguf --host 127.0.0.1 --port 8088 -c 2048 -np 1 -t 3 -ngl 0 --no-mmproj-offload
+Restart=on-failure
+RestartSec=10
+MemoryHigh=1500M
+MemoryMax=2G
+MemorySwapMax=0
+CPUQuota=250%
+NoNewPrivileges=yes
+[Install]
+WantedBy=default.target
+
+# /home/sequororin/.config/systemd/user/nano-display.service
+[Unit]
+Description=TurtleBot Nano display and dry-run chat
+After=graphical-session.target
+PartOf=graphical-session.target
+[Service]
+StandardOutput=append:%h/nano_app/nano-display.log
+StandardError=append:%h/nano_app/nano-display.log
+WorkingDirectory=%h/nano_app
+Environment=QT_IM_MODULE=ibus
+Environment=XMODIFIERS=@im=ibus
+Environment=GTK_IM_MODULE=ibus
+Environment=DBUS_SESSION_BUS_ADDRESS=unix:path=/run/user/1000/bus
+EnvironmentFile=-%h/nano_app/display.env
+ExecStart=%h/napari_viewer_env/bin/python %h/nano_app/turtlebot_display.py --screenshot
+Restart=on-failure
+RestartSec=3
+MemoryMax=1350M
+NoNewPrivileges=yes
+[Install]
+WantedBy=graphical-session.target
+
+# /home/sequororin/.config/systemd/user/nano-display.service.d/10-stable-output.conf
+[Service]
+ExecStartPre=/bin/sh -c "DISPLAY=:1 XAUTHORITY=/run/user/1000/gdm/Xauthority /usr/bin/xrandr --output DP-0 --mode 1920x1200 --rate 59.88"
+
+# /home/sequororin/.config/systemd/user/nano-display.service.d/20-hangul-input.conf
+[Unit]
+Wants=nano-hangul.service
+After=nano-hangul.service
+[Service]
+ExecStartPre=%h/nano_app/ensure_hangul_input.sh

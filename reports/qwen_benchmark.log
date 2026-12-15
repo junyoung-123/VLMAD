@@ -1,0 +1,17 @@
+Running as unit: nano-qwen-benchmark.service
+qwen3_vl_2b_q4 {"text": "앞으로 1초 천천히 가", "expected": {"action": "forward", "duration_s": 1}, "response": {"action": "forward", "direction": null, "angle_deg": null, "duration_s": 1.0, "target": null}, "correct": true, "seconds": 6.9}
+qwen3_vl_2b_q4 {"text": "뒤로 0.5초 가", "expected": {"action": "back", "duration_s": 0.5}, "response": {"action": "back", "direction": null, "angle_deg": null, "duration_s": 0.5, "target": null}, "correct": true, "seconds": 3.86}
+qwen3_vl_2b_q4 {"text": "왼쪽으로 90도 돌아", "expected": {"action": "turn", "direction": "left", "angle_deg": 90}, "response": {"action": "turn", "direction": "left", "angle_deg": 90, "duration_s": 0.5, "target": null}, "correct": true, "seconds": 4.53}
+qwen3_vl_2b_q4 {"text": "오른쪽으로 45도 회전해", "expected": {"action": "turn", "direction": "right", "angle_deg": 45}, "response": {"action": "turn", "direction": "right", "angle_deg": 45, "duration_s": 0.5, "target": null}, "correct": true, "seconds": 4.28}
+qwen3_vl_2b_q4 {"text": "사람 피해 의자로 가", "expected": {"action": "navigate", "target": "chair"}, "response": {"action": "navigate", "direction": "right", "angle_deg": 0, "duration_s": 0.5, "target": "chair"}, "correct": true, "seconds": 4.11}
+qwen3_vl_2b_q4 {"text": "앞으로 가지 마", "expected": {"action": "reject"}, "response": {"action": "forward", "direction": null, "angle_deg": null, "duration_s": 0.5, "target": "가지"}, "correct": false, "seconds": 3.5}
+qwen3_vl_2b_q4 {"text": "멈춰", "expected": {"action": "stop"}, "response": {"action": "stop", "direction": null, "angle_deg": null, "duration_s": 0.5, "target": null}, "correct": true, "seconds": 3.78}
+TEXT_MEMORY MemoryCurrent=2514472960
+
+PIPELINE_PLAN_ONLY {"text": "앞으로 1초 천천히 가", "steps": [{"action": "forward", "duration": 1.0, "speed": "slow"}], "origin": "Qwen3-VL-2B+grounded_fallback", "seconds": 12.89, "executed": false}
+PIPELINE_PLAN_ONLY {"text": "뒤로 0.5초 천천히 가", "steps": [{"action": "back", "duration": 0.5, "speed": "slow"}], "origin": "Qwen3-VL-2B+grounded_fallback", "seconds": 3.81, "executed": false}
+PIPELINE_PLAN_ONLY {"text": "오른쪽으로 45도 회전해", "steps": [{"action": "turn_angle", "direction": "right", "angle_deg": 45.0, "speed": "slow"}], "origin": "Qwen3-VL-2B+explicit_angle_validation", "seconds": 4.19, "executed": false}
+{"label": "qwen2b", "raw": "{\n  \"chair_visible\": false,\n  \"cable_visible\": true,\n  \"description\": \"사진에 검은 케이블이 보입니다.\"\n}", "seconds": 24.75, "usage": {"completion_tokens": 37, "prompt_tokens": 286, "total_tokens": 323, "prompt_tokens_details": {"cached_tokens": 1}}, "finish_reason": "stop", "executed": false, "response": {"chair_visible": false, "cable_visible": true, "description": "사진에 검은 케이블이 보입니다."}, "correct_visible_flags": true}
+VISION_MEMORY MemoryCurrent=2516303872
+
+PRODUCTION_SERVICES_RESTORED

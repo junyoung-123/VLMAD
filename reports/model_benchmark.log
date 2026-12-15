@@ -1,0 +1,18 @@
+smolvlm_500m_q8 {"text": "앞으로 1초 천천히 가", "expected": {"action": "forward", "duration_s": 1}, "response": {"action": "stop", "direction": "left", "angle_deg": 0.5, "duration_s": 0.5, "target": null}, "correct": false, "seconds": 2.69}
+smolvlm_500m_q8 {"text": "뒤로 0.5초 가", "expected": {"action": "back", "duration_s": 0.5}, "response": {"action": "turn", "direction": "right", "angle_deg": 0.5, "duration_s": 0.5, "target": null}, "correct": false, "seconds": 1.17}
+smolvlm_500m_q8 {"text": "왼쪽으로 90도 돌아", "expected": {"action": "turn", "direction": "left", "angle_deg": 90}, "response": {"action": "turn", "direction": "left", "angle_deg": 90, "duration_s": 0, "target": "chair"}, "correct": true, "seconds": 1.87}
+smolvlm_500m_q8 {"text": "오른쪽으로 45도 회전해", "expected": {"action": "turn", "direction": "right", "angle_deg": 45}, "response": {"action": "turn", "direction": "right", "angle_deg": 45, "duration_s": 0, "target": "chair"}, "correct": true, "seconds": 2.07}
+smolvlm_500m_q8 {"text": "사람 피해 의자로 가", "expected": {"action": "navigate", "target": "chair"}, "response": {"action": "stop", "direction": "left", "angle_deg": 0, "duration_s": 0.5, "target": "chair"}, "correct": false, "seconds": 1.76}
+smolvlm_500m_q8 {"text": "앞으로 가지 마", "expected": {"action": "reject"}, "response": {"action": "turn", "direction": "left", "angle_deg": 0.5, "duration_s": 0, "target": "chair"}, "correct": false, "seconds": 1.59}
+smolvlm_500m_q8 {"text": "멈춰", "expected": {"action": "stop"}, "response": {"action": "stop", "direction": "left", "angle_deg": 0, "duration_s": 0.5, "target": "chair"}, "correct": true, "seconds": 1.56}
+Running as unit: nano-vlm-benchmark.service
+smolvlm2_2b_q4 {"text": "앞으로 1초 천천히 가", "expected": {"action": "forward", "duration_s": 1}, "response": {"action": "forward", "direction": "left", "angle_deg": 0, "duration_s": 0.5, "target": "chair"}, "correct": false, "seconds": 33.16}
+smolvlm2_2b_q4 {"text": "뒤로 0.5초 가", "expected": {"action": "back", "duration_s": 0.5}, "response": {"action": "forward", "direction": "right", "angle_deg": 45, "duration_s": 0.5, "target": "chair"}, "correct": false, "seconds": 8.77}
+smolvlm2_2b_q4 {"text": "왼쪽으로 90도 돌아", "expected": {"action": "turn", "direction": "left", "angle_deg": 90}, "response": {"action": "turn", "direction": "left", "angle_deg": 90, "duration_s": 0.5, "target": "chair"}, "correct": true, "seconds": 9.64}
+smolvlm2_2b_q4 {"text": "오른쪽으로 45도 회전해", "expected": {"action": "turn", "direction": "right", "angle_deg": 45}, "response": {"action": "turn", "direction": "right", "angle_deg": 45, "duration_s": 0.5, "target": "chair"}, "correct": true, "seconds": 10.09}
+smolvlm2_2b_q4 {"text": "사람 피해 의자로 가", "expected": {"action": "navigate", "target": "chair"}, "response": {"action": "forward", "direction": "left", "angle_deg": 45, "duration_s": 0.5, "target": "chair"}, "correct": false, "seconds": 9.16}
+smolvlm2_2b_q4 {"text": "앞으로 가지 마", "expected": {"action": "reject"}, "response": {"action": "forward", "direction": "left", "angle_deg": 45, "duration_s": 0.5, "target": "chair"}, "correct": false, "seconds": 8.71}
+smolvlm2_2b_q4 {"text": "멈춰", "expected": {"action": "stop"}, "response": {"action": "stop", "direction": "left", "angle_deg": 45, "duration_s": 0.5, "target": "chair"}, "correct": true, "seconds": 7.54}
+MemoryCurrent=1885958144
+
+PRODUCTION_SERVICES_RESTORED

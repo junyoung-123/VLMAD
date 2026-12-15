@@ -1,0 +1,39 @@
+{
+  "selected_on": "2026-11-02",
+  "name": "Qwen3-VL-2B-Instruct",
+  "weights": "Qwen3VL-2B-Instruct-Q4_K_M.gguf",
+  "projector": "mmproj-Qwen3VL-2B-Instruct-Q8_0.gguf",
+  "source": "https://huggingface.co/Qwen/Qwen3-VL-2B-Instruct-GGUF",
+  "inference_host": "Nano",
+  "architecture": "aarch64",
+  "backend": "llama.cpp CPU",
+  "runtime_commit": "785322d17f2d51e5185cf996a1f4e46d87640841",
+  "runtime": "/home/sequororin/nano_app/runtime/llama_qwen3/build_cpu/bin/llama-server",
+  "endpoint": "http://127.0.0.1:8088",
+  "threads": 3,
+  "context": 2048,
+  "image_max_tokens": 256,
+  "benchmarks": [
+    {
+      "model": "smolvlm_500m_q8",
+      "core_intent_correct": 3,
+      "cases": 7,
+      "mean_seconds": 1.82
+    },
+    {
+      "model": "smolvlm2_2b_q4",
+      "core_intent_correct": 3,
+      "cases": 7,
+      "mean_seconds": 12.44
+    },
+    {
+      "model": "qwen3_vl_2b_q4",
+      "core_intent_correct": 6,
+      "cases": 7,
+      "mean_seconds": 4.42
+    }
+  ],
+  "motion_tested": false,
+  "semantic_navigation_ready": false,
+  "image_request_policy": "Temporarily pause semantic VFM when MemAvailable < 2048 MiB; resume automatically; capture untouched."
+}
