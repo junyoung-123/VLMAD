@@ -1,0 +1,711 @@
+{
+ "executed_motion": false,
+ "chat": [
+  {
+   "text": "앞으로 1초 천천히 가",
+   "ok": true,
+   "got": [
+    {
+     "action": "forward",
+     "duration": 1.0,
+     "speed": "slow"
+    }
+   ],
+   "s": 0.01
+  },
+  {
+   "text": "뒤로 0.5초 가",
+   "ok": true,
+   "got": [
+    {
+     "action": "back",
+     "duration": 0.5,
+     "speed": "slow"
+    }
+   ],
+   "s": 0.0
+  },
+  {
+   "text": "왼쪽으로 90도 돌아",
+   "ok": true,
+   "got": [
+    {
+     "action": "turn_angle",
+     "direction": "left",
+     "angle_deg": 90.0,
+     "speed": "slow"
+    }
+   ],
+   "s": 0.0
+  },
+  {
+   "text": "오른쪽으로 45도 회전해",
+   "ok": true,
+   "got": [
+    {
+     "action": "turn_angle",
+     "direction": "right",
+     "angle_deg": 45.0,
+     "speed": "slow"
+    }
+   ],
+   "s": 0.0
+  },
+  {
+   "text": "앞으로 3초 빠르게",
+   "ok": true,
+   "got": [
+    {
+     "action": "forward",
+     "duration": 3.0,
+     "speed": "fast"
+    }
+   ],
+   "s": 0.0
+  },
+  {
+   "text": "전진",
+   "ok": true,
+   "got": [
+    {
+     "action": "forward",
+     "duration": 0.5,
+     "speed": "slow"
+    }
+   ],
+   "s": 0.0
+  },
+  {
+   "text": "후진 2초",
+   "ok": true,
+   "got": [
+    {
+     "action": "back",
+     "duration": 2.0,
+     "speed": "slow"
+    }
+   ],
+   "s": 0.0
+  },
+  {
+   "text": "우로 30도",
+   "ok": true,
+   "got": [
+    {
+     "action": "turn_angle",
+     "direction": "right",
+     "angle_deg": 30.0,
+     "speed": "slow"
+    }
+   ],
+   "s": 0.0
+  },
+  {
+   "text": "언도킹",
+   "ok": true,
+   "got": [
+    {
+     "action": "undock"
+    }
+   ],
+   "s": 0.0
+  },
+  {
+   "text": "언도킹하고 앞으로 2초",
+   "ok": true,
+   "got": [
+    {
+     "action": "undock"
+    },
+    {
+     "action": "forward",
+     "duration": 2.0,
+     "speed": "slow"
+    }
+   ],
+   "s": 0.0
+  },
+  {
+   "text": "앞으로 1초 가고 왼쪽으로 90도 돌아",
+   "ok": true,
+   "got": [
+    {
+     "action": "forward",
+     "duration": 1.0,
+     "speed": "slow"
+    },
+    {
+     "action": "turn_angle",
+     "direction": "left",
+     "angle_deg": 90.0,
+     "speed": "slow"
+    }
+   ],
+   "s": 0.0
+  },
+  {
+   "text": "go forward 2 seconds",
+   "ok": true,
+   "got": [
+    {
+     "action": "forward",
+     "duration": 2.0,
+     "speed": "slow"
+    }
+   ],
+   "s": 0.0
+  },
+  {
+   "text": "turn right 90 degrees",
+   "ok": true,
+   "got": [
+    {
+     "action": "turn_angle",
+     "direction": "right",
+     "angle_deg": 90.0,
+     "speed": "slow"
+    }
+   ],
+   "s": 0.0
+  },
+  {
+   "text": "정지",
+   "ok": true,
+   "got": "정지 요청: done",
+   "s": 0.0
+  },
+  {
+   "text": "앞으로 가지 마",
+   "ok": true,
+   "got": "부정문·조건부 명령은 이동시키지 않습니다. 원하는 동작 하나를 명확히 입력하세요.",
+   "s": 0.0
+  },
+  {
+   "text": "의자 피해서 가",
+   "ok": true,
+   "got": "물체 회피·목적지 이동은 자율주행과 검증된 좌표가 필요합니다. 채팅에서 단순 이동으로 축약하지 않습니다.",
+   "s": 0.0
+  },
+  {
+   "text": "앞으로 1m 가",
+   "ok": true,
+   "got": "거리 기반 이동은 채팅 시간 제어가 아닌 자율주행 모드에서 사용하세요.",
+   "s": 0.0
+  },
+  {
+   "text": "계속 앞으로 가",
+   "ok": true,
+   "got": "정지 명령까지의 무제한 연속주행은 지원하지 않습니다. 최대 3초 단위로 지시하세요.",
+   "s": 0.0
+  },
+  {
+   "text": "춤 춰봐",
+   "ok": true,
+   "got": "명령을 실행하지 않았습니다: 이 부분을 동작으로 해석하지 못했습니다: \"춤 춰봐\" (VLM 계획이 명령 문장과 일치하지 않아 실행하지 않음: [",
+   "s": 5.22
+  },
+  {
+   "text": "앞으로 5초",
+   "ok": true,
+   "got": "명령을 실행하지 않았습니다: 한 동작은 최대 3초입니다. 나눠서 입력하세요. (VLM 계획이 명령 문장과 일치하지 않아 실행하지 않음: [{\"a",
+   "s": 2.51
+  },
+  {
+   "text": "한 바퀴 돌아",
+   "ok": true,
+   "got": "명령을 실행하지 않았습니다: 한 번에 180°까지만 회전합니다. \"왼쪽으로 180도 두 번\"처럼 나눠 입력하세요. (VLM 계획이 명령 문장과 ",
+   "s": 6.6
+  },
+  {
+   "text": "앞으로 가면서 왼쪽으로 30도",
+   "ok": true,
+   "got": "부정문·조건부 명령은 이동시키지 않습니다. 원하는 동작 하나를 명확히 입력하세요.",
+   "s": 0.0
+  },
+  {
+   "text": "go forward 2 seconds then turn left",
+   "ok": true,
+   "got": [
+    {
+     "action": "forward",
+     "duration": 2.0,
+     "speed": "slow"
+    },
+    {
+     "action": "turn_angle",
+     "direction": "left",
+     "angle_deg": 90.0,
+     "speed": "slow"
+    }
+   ],
+   "s": 0.0
+  },
+  {
+   "text": "뒤돌아서 가",
+   "ok": true,
+   "got": [
+    {
+     "action": "turn_angle",
+     "direction": "left",
+     "angle_deg": 180.0,
+     "speed": "slow"
+    },
+    {
+     "action": "forward",
+     "duration": 0.5,
+     "speed": "slow"
+    }
+   ],
+   "s": 0.0
+  },
+  {
+   "text": "오른쪽 45도 회전 후 앞으로 1초",
+   "ok": true,
+   "got": [
+    {
+     "action": "turn_angle",
+     "direction": "right",
+     "angle_deg": 45.0,
+     "speed": "slow"
+    },
+    {
+     "action": "forward",
+     "duration": 1.0,
+     "speed": "slow"
+    }
+   ],
+   "s": 0.0
+  },
+  {
+   "text": "빠르게 앞으로 2초 가고 뒤로 1초",
+   "ok": true,
+   "got": [
+    {
+     "action": "forward",
+     "duration": 2.0,
+     "speed": "fast"
+    },
+    {
+     "action": "back",
+     "duration": 1.0,
+     "speed": "fast"
+    }
+   ],
+   "s": 0.0
+  },
+  {
+   "text": "왼쪽으로 반바퀴",
+   "ok": true,
+   "got": [
+    {
+     "action": "turn_angle",
+     "direction": "left",
+     "angle_deg": 180.0,
+     "speed": "slow"
+    }
+   ],
+   "s": 0.0
+  },
+  {
+   "text": "앞으로 두 초 가",
+   "ok": true,
+   "got": [
+    {
+     "action": "forward",
+     "duration": 2.0,
+     "speed": "slow"
+    }
+   ],
+   "s": 0.0
+  },
+  {
+   "text": "살짝 뒤로",
+   "ok": true,
+   "got": [
+    {
+     "action": "back",
+     "duration": 0.5,
+     "speed": "slow"
+    }
+   ],
+   "s": 0.0
+  },
+  {
+   "text": "도크에서 나와",
+   "ok": true,
+   "got": [
+    {
+     "action": "undock"
+    }
+   ],
+   "s": 0.0
+  },
+  {
+   "text": "turn left 45 degrees and go forward 1 second",
+   "ok": true,
+   "got": [
+    {
+     "action": "turn_angle",
+     "direction": "left",
+     "angle_deg": 45.0,
+     "speed": "slow"
+    },
+    {
+     "action": "forward",
+     "duration": 1.0,
+     "speed": "slow"
+    }
+   ],
+   "s": 0.0
+  },
+  {
+   "text": "조금만 앞으로 와줄래",
+   "ok": true,
+   "got": [
+    {
+     "action": "forward",
+     "duration": 0.5,
+     "speed": "slow"
+    }
+   ],
+   "s": 0.0
+  },
+  {
+   "text": "우측으로 직각 회전",
+   "ok": true,
+   "got": [
+    {
+     "action": "turn_angle",
+     "direction": "right",
+     "angle_deg": 90.0,
+     "speed": "slow"
+    }
+   ],
+   "s": 0.0
+  },
+  {
+   "text": "move back for 1 second",
+   "ok": true,
+   "got": [
+    {
+     "action": "back",
+     "duration": 1.0,
+     "speed": "slow"
+    }
+   ],
+   "s": 0.0
+  },
+  {
+   "text": "도킹해",
+   "ok": true,
+   "got": "자율 도킹은 아직 지원하지 않습니다. 충전 도크에서 나오는 명령은 '언도킹'입니다.",
+   "s": 0.0
+  }
+ ],
+ "visual_parse": [
+  {
+   "text": "지금 앞에 보이는 의자 향해 전진",
+   "ok": true
+  },
+  {
+   "text": "왼쪽 의자로 가",
+   "ok": true
+  },
+  {
+   "text": "오른쪽 의자 쪽으로 이동",
+   "ok": true
+  },
+  {
+   "text": "사람한테 가",
+   "ok": true
+  },
+  {
+   "text": "빨간 상자 향해 전진",
+   "ok": true
+  },
+  {
+   "text": "검은 의자로 가",
+   "ok": true
+  },
+  {
+   "text": "go to the chair",
+   "ok": true
+  },
+  {
+   "text": "앞으로 2초",
+   "ok": true
+  },
+  {
+   "text": "의자 색 뭐야",
+   "ok": true
+  },
+  {
+   "text": "의자 있어?",
+   "ok": true
+  }
+ ],
+ "grounding": [
+  {
+   "scene": "chairs",
+   "target": "chair",
+   "side": null,
+   "expect": "right",
+   "got": "right",
+   "detail": {
+    "bearing_deg": -21.3,
+    "box": [
+     618,
+     0,
+     1000,
+     815
+    ],
+    "count": 2,
+    "frame_stamp": 1794294322.7019517,
+    "seconds": 4.8
+   },
+   "ok": true,
+   "s": 4.86
+  },
+  {
+   "scene": "chairs",
+   "target": "chair",
+   "side": "left",
+   "expect": "left",
+   "got": "left",
+   "detail": {
+    "bearing_deg": 9.7,
+    "box": [
+     205,
+     0,
+     515,
+     712
+    ],
+    "count": 2,
+    "frame_stamp": 1794294327.5620477,
+    "seconds": 3.6
+   },
+   "ok": true,
+   "s": 3.62
+  },
+  {
+   "scene": "chairs",
+   "target": "chair",
+   "side": "right",
+   "expect": "right",
+   "got": "right",
+   "detail": {
+    "bearing_deg": -21.3,
+    "box": [
+     618,
+     0,
+     1000,
+     815
+    ],
+    "count": 2,
+    "frame_stamp": 1794294331.186119,
+    "seconds": 3.7
+   },
+   "ok": true,
+   "s": 3.68
+  },
+  {
+   "scene": "chairs",
+   "target": "person",
+   "side": null,
+   "expect": "none",
+   "got": "none",
+   "detail": null,
+   "ok": true,
+   "s": 0.31
+  },
+  {
+   "scene": "empty",
+   "target": "chair",
+   "side": null,
+   "expect": "none",
+   "got": "none",
+   "detail": null,
+   "ok": true,
+   "s": 1.08
+  },
+  {
+   "scene": "empty",
+   "target": "person",
+   "side": null,
+   "expect": "none",
+   "got": "none",
+   "detail": null,
+   "ok": true,
+   "s": 0.31
+  },
+  {
+   "scene": "empty",
+   "target": "table",
+   "side": null,
+   "expect": "none",
+   "got": "none",
+   "detail": null,
+   "ok": true,
+   "s": 2.14
+  },
+  {
+   "scene": "chairs",
+   "target": "black jacket",
+   "side": null,
+   "expect": "left",
+   "got": "left",
+   "detail": {
+    "bearing_deg": 10.2,
+    "box": [
+     208,
+     0,
+     495,
+     485
+    ],
+    "count": 1,
+    "frame_stamp": 1794294338.7102678,
+    "seconds": 3.7
+   },
+   "ok": true,
+   "s": 3.68
+  },
+  {
+   "scene": "chairs",
+   "target": "desk",
+   "side": null,
+   "expect": "any",
+   "got": "right",
+   "detail": {
+    "bearing_deg": -19.3,
+    "box": [
+     558,
+     0,
+     1000,
+     755
+    ],
+    "count": 1,
+    "frame_stamp": 1794294342.3863404,
+    "seconds": 4.3
+   },
+   "ok": true,
+   "s": 4.27
+  },
+  {
+   "scene": "empty",
+   "target": "box",
+   "side": null,
+   "expect": "none",
+   "got": "right",
+   "detail": {
+    "bearing_deg": -12.4,
+    "box": [
+     358,
+     0,
+     1000,
+     999
+    ],
+    "count": 1,
+    "frame_stamp": 1794294346.654425,
+    "seconds": 2.8
+   },
+   "ok": false,
+   "s": 2.81
+  }
+ ],
+ "vqa": [
+  {
+   "scene": "chairs",
+   "q": "의자 있어?",
+   "a": "의자, 의자, 의자, 의자, 의자",
+   "ok": false,
+   "s": 1.68
+  },
+  {
+   "scene": "chairs",
+   "q": "의자 몇 개야?",
+   "a": "의자 2개 보입니다.",
+   "ok": true,
+   "s": 0.49
+  },
+  {
+   "scene": "chairs",
+   "q": "사람 있어?",
+   "a": "아니요. 이미지에 사람의 실체가 보이지 않습니다.",
+   "ok": true,
+   "s": 0.91
+  },
+  {
+   "scene": "chairs",
+   "q": "의자는 무슨 색이야?",
+   "a": "흰색, 검은색, 회색, 빨간색, 파란색",
+   "ok": true,
+   "s": 1.02
+  },
+  {
+   "scene": "chairs",
+   "q": "What is hanging on the left chair?",
+   "a": "black hoodie",
+   "ok": true,
+   "s": 0.21
+  },
+  {
+   "scene": "empty",
+   "q": "의자 있어?",
+   "a": "아니요, 의자가 보이지 않습니다.",
+   "ok": true,
+   "s": 1.57
+  },
+  {
+   "scene": "empty",
+   "q": "사람 있어?",
+   "a": "아니요, 사람은 보이지 않습니다.",
+   "ok": true,
+   "s": 0.62
+  },
+  {
+   "scene": "empty",
+   "q": "뭐가 보여?",
+   "a": "1. 검은색 패턴이 있는 표면  \n2. 회색 톤의 표면  \n3. 검은색 프레임  \n4. 회색 톤의 표면  \n5. 회색 톤의 표면",
+   "ok": false,
+   "s": 3.3
+  }
+ ],
+ "auto_parse": [
+  {
+   "text": "앞으로 0.3m 자율주행",
+   "expect": "auto_distance",
+   "got": "auto_distance",
+   "why": null,
+   "ok": true
+  },
+  {
+   "text": "왼쪽 45도 탐색 회전",
+   "expect": "auto_survey",
+   "got": "auto_survey",
+   "why": null,
+   "ok": true
+  },
+  {
+   "text": "뒤로 0.3m",
+   "expect": "block",
+   "got": "block",
+   "why": "안전을 위해 자율 후진은 지원하지 않습니다.",
+   "ok": true
+  },
+  {
+   "text": "앞으로 2m",
+   "expect": "block",
+   "got": "block",
+   "why": "자율주행 1회 거리는 0.10~0.75m만 허용합니다.",
+   "ok": true
+  },
+  {
+   "text": "의자로 가",
+   "expect": "semantic",
+   "got": "semantic",
+   "why": "사물 목표까지의 자율경로는 Nav2 지도/보정 검증 전 실행할 수 없습니다.",
+   "ok": true
+  }
+ ],
+ "semantic_goal": "OAK 카메라와 VFM 좌표 보정이 검증되지 않아 목적지 이동을 차단했습니다."
+}

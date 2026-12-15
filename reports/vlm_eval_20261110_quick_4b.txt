@@ -1,0 +1,13 @@
+G empty box => None
+G empty table => None
+G empty chair => None
+G empty cabinet => None
+G chairs chair => (-21.0, [620, 0, 999, 812])
+G chairs desk => (-19.5, [575, 107, 998, 700])
+G chairs box => (-9.6, [588, 0, 688, 150])
+G chairs black jacket => (10.7, [208, 0, 494, 520])
+G chairs trash can => None
+Q chairs 의자 있어? => 네, 의자가 있습니다.
+Q chairs 의자는 무슨 색이야? => 흰색
+Q chairs 뭐가 보여? => 흰색 회전 의자 두 개, 검은색 후드티, 책상, 서랍장, 투명 플라스틱 용기, 바닥에 쓰레기봉투, 철제 선반.
+Q empty 뭐가 보여? => 검은색 격자 패턴과 은색 금속 질감의 표면이 나란히 배치된 부분입니다.
