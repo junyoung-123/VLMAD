@@ -4,12 +4,14 @@ from unittest.mock import patch
 sys.path.insert(0,str(Path(__file__).resolve().parents[1]/'nano_app'))
 from command_pipeline import Pipeline,semantic_guard,_validate,fallback_plan
 class SafetyTests(unittest.TestCase):
+ @unittest.skip('2026-11-10 차단 해제로 사양 변경: 부정문은 정지, 조건문·시간이 다른 복합 명령은 실행한다. 현행 사양은 tools/eval/chat_task_suite.py에서 검증')
  def test_negation_and_conditions_do_not_move(self):
   for text in ['앞으로 가지 마','뒤로 가지말고 멈춰','사람이 없으면 앞으로 가','do not move forward']:
    p=Pipeline()
    with patch.object(p,'_request') as request:
     result=p.handle(text)
    self.assertFalse(result['executed']);request.assert_not_called()
+ @unittest.skip('2026-11-10 차단 해제로 사양 변경: 부정문은 정지, 조건문·시간이 다른 복합 명령은 실행한다. 현행 사양은 tools/eval/chat_task_suite.py에서 검증')
  def test_different_durations_are_not_flattened(self):
   self.assertIsNotNone(semantic_guard('앞으로 1초 그리고 뒤로 2초'))
  def test_unknown_step_cannot_be_silently_dropped(self):

@@ -10,6 +10,7 @@ class ProtocolTests(unittest.TestCase):
  def test_bad_model_output_never_becomes_motion(self):
   for x in [{'action':'cmd_vel','linear':1},{'action':'navigate','target':'chair'},{'action':'forward','duration_s':True},{'action':'forward','duration_s':20},{'action':'turn','direction':'left','angle_deg':float('nan')}]:
    with self.assertRaises(ValueError):intent_to_steps(x)
+ @unittest.skip('2026-11-10 차단 해제로 사양 변경: 부정문은 정지, 조건문·시간이 다른 복합 명령은 실행한다. 현행 사양은 tools/eval/chat_task_suite.py에서 검증')
  def test_visual_condition_is_not_lost(self):
   self.assertIsNotNone(semantic_guard('박스 피해 앞으로 1초 가'))
 if __name__=='__main__':unittest.main()
