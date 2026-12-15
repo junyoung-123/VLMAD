@@ -1,0 +1,16 @@
+충전 전력 절약 모드 — 2026-11-10 (로봇 시간 2026-11-09 21:4x EST)
+
+중지한 것 (stop만, disable 안 함 → 로봇 재부팅 시 자동 복귀)
+- oak-to-nano-bridge.service, robot-oak-stereo.service, semantic-path-planner.service
+- turtlebot4-lidar-autoheal.service
+- 기본 OAK 노드: ros2 service call /oakd/stop_camera std_srvs/srv/Trigger
+- RPLidar 모터: ros2 service call /stop_motor std_srvs/srv/Empty
+
+유지: turtlebot4.service(Create3 통신·도킹 상태), turtlebot-chat-mux(게이트웨이·조이스틱), controller-reconnect, ros-autoheal
+
+충전 전류: 약 +0.2A → OAK 정지 후 +0.4A → 라이다 정지 후 +0.5A (도킹 확인됨)
+
+복구 (재부팅 없이):
+  ros2 service call /start_motor std_srvs/srv/Empty
+  systemctl --user start turtlebot4-lidar-autoheal robot-oak-stereo oak-to-nano-bridge semantic-path-planner
+  (기본 OAK 노드는 stop 상태로 두면 robot-oak-stereo가 카메라를 사용)

@@ -1,0 +1,6 @@
+ACTUAL_PLANNER {"text": "앞으로 1초 천천히 가", "steps": [{"action": "forward", "duration": 1.0, "speed": "slow"}], "planner": "Qwen3-VL-2B+intent_validation", "seconds": 6.99, "executed": false}
+ACTUAL_PLANNER {"text": "뒤로 0.5초 천천히 가", "steps": [{"action": "back", "duration": 0.5, "speed": "slow"}], "planner": "Qwen3-VL-2B+intent_validation", "seconds": 4.15, "executed": false}
+ACTUAL_PLANNER {"text": "오른쪽으로 45도 회전해", "steps": [{"action": "turn_angle", "direction": "right", "angle_deg": 45.0, "speed": "slow"}], "planner": "Qwen3-VL-2B+explicit_angle_validation", "seconds": 4.3, "executed": false}
+ACTUAL_VQA {"answer": "아니요, 사진에 의자가 보이지 않아요. 검은 선은 사진의 왼쪽과 오른쪽에 위치해 있습니다.", "image_received_at": 1793602712.6249316, "image_age_at_request": 0.102, "inference_seconds": 26.91, "source": "camera_latest.jpg", "executed": false}
+VFM_RESUMED 15.865
+READ_ONLY_STATUS {"ok": true, "id": "d9e971dcaf", "status": "done", "mode": "joystick", "active": null, "controller_connected": false, "scan_fresh": true, "odom_fresh": true, "nav2_semantic_ready": false, "output_conflict": false, "manual_button": false, "manual_input_fresh": false, "manual_inhibited": true, "is_docked": true, "front_distance_m": 0.218, "rear_distance_m": 0.236, "forward_clear": false, "back_clear": false, "turn_clear": false}

@@ -1,0 +1,196 @@
+{
+  "checked_at": 1793602697.22042,
+  "inference_host": "ubuntu",
+  "architecture": "aarch64",
+  "executed_motion": false,
+  "plans": [
+    {
+      "text": "앞으로 1초 천천히 가",
+      "steps": [
+        {
+          "action": "forward",
+          "duration": 1.0,
+          "speed": "slow"
+        }
+      ],
+      "planner": "Qwen3-VL-2B+intent_validation",
+      "seconds": 6.99,
+      "executed": false
+    },
+    {
+      "text": "뒤로 0.5초 천천히 가",
+      "steps": [
+        {
+          "action": "back",
+          "duration": 0.5,
+          "speed": "slow"
+        }
+      ],
+      "planner": "Qwen3-VL-2B+intent_validation",
+      "seconds": 4.15,
+      "executed": false
+    },
+    {
+      "text": "오른쪽으로 45도 회전해",
+      "steps": [
+        {
+          "action": "turn_angle",
+          "direction": "right",
+          "angle_deg": 45.0,
+          "speed": "slow"
+        }
+      ],
+      "planner": "Qwen3-VL-2B+explicit_angle_validation",
+      "seconds": 4.3,
+      "executed": false
+    }
+  ],
+  "negative_command": {
+    "action": "intent",
+    "intent": "ambiguous_condition",
+    "planner": "semantic_safety_gate",
+    "executed": false,
+    "motion_enabled": false,
+    "blocked_by": [
+      "부정문·조건부 명령은 이동시키지 않습니다. 원하는 동작 하나를 명확히 입력하세요."
+    ],
+    "reply": "부정문·조건부 명령은 이동시키지 않습니다. 원하는 동작 하나를 명확히 입력하세요."
+  },
+  "vqa": {
+    "answer": "아니요, 사진에 의자가 보이지 않아요. 검은 선은 사진의 왼쪽과 오른쪽에 위치해 있습니다.",
+    "image_received_at": 1793602712.6249316,
+    "image_age_at_request": 0.102,
+    "inference_seconds": 26.91,
+    "source": "camera_latest.jpg",
+    "executed": false
+  },
+  "vfm_after_vision": {
+    "state": "live",
+    "frame": 1,
+    "infer_s": 15.865,
+    "occupied_voxels": 242283,
+    "rgb_measured_voxels": 0,
+    "viewer_sent": 1,
+    "viewer_dropped": 0,
+    "snapshot": "/home/sequororin/nano_app/data/semantic_occ_latest.npz",
+    "top_classes": [
+      {
+        "id": 1,
+        "name": "wall",
+        "voxels": 106653
+      },
+      {
+        "id": 4,
+        "name": "door",
+        "voxels": 89789
+      },
+      {
+        "id": 2,
+        "name": "floor",
+        "voxels": 33124
+      },
+      {
+        "id": 17,
+        "name": "ceiling",
+        "voxels": 12588
+      },
+      {
+        "id": 9,
+        "name": "window",
+        "voxels": 118
+      },
+      {
+        "id": 116,
+        "name": "radiator",
+        "voxels": 11
+      }
+    ],
+    "checkpoint": "general_vfm_v2",
+    "classes": 121
+  },
+  "model_api": {
+    "models": [
+      {
+        "name": "/home/sequororin/nano_app/models/qwen3_vl_2b/Qwen3VL-2B-Instruct-Q4_K_M.gguf",
+        "model": "/home/sequororin/nano_app/models/qwen3_vl_2b/Qwen3VL-2B-Instruct-Q4_K_M.gguf",
+        "modified_at": "",
+        "size": "",
+        "digest": "",
+        "type": "model",
+        "description": "",
+        "tags": [
+          ""
+        ],
+        "capabilities": [
+          "completion",
+          "multimodal"
+        ],
+        "parameters": "",
+        "details": {
+          "parent_model": "",
+          "format": "gguf",
+          "family": "",
+          "families": [
+            ""
+          ],
+          "parameter_size": "",
+          "quantization_level": ""
+        }
+      }
+    ],
+    "object": "list",
+    "data": [
+      {
+        "id": "/home/sequororin/nano_app/models/qwen3_vl_2b/Qwen3VL-2B-Instruct-Q4_K_M.gguf",
+        "aliases": [
+          "/home/sequororin/nano_app/models/qwen3_vl_2b/Qwen3VL-2B-Instruct-Q4_K_M.gguf"
+        ],
+        "tags": [],
+        "object": "model",
+        "architecture": {
+          "input_modalities": [
+            "text",
+            "image",
+            "video"
+          ],
+          "output_modalities": [
+            "text"
+          ]
+        },
+        "created": 1793602767,
+        "owned_by": "llamacpp",
+        "meta": {
+          "vocab_type": 2,
+          "n_vocab": 151936,
+          "n_ctx": 2048,
+          "n_ctx_train": 262144,
+          "n_embd": 2048,
+          "n_params": 1720574976,
+          "size": 1101457408,
+          "ftype": "Q4_K - Medium"
+        }
+      }
+    ]
+  },
+  "robot_read_only": {
+    "ok": true,
+    "id": "d9e971dcaf",
+    "status": "done",
+    "mode": "joystick",
+    "active": null,
+    "controller_connected": false,
+    "scan_fresh": true,
+    "odom_fresh": true,
+    "nav2_semantic_ready": false,
+    "output_conflict": false,
+    "manual_button": false,
+    "manual_input_fresh": false,
+    "manual_inhibited": true,
+    "is_docked": true,
+    "front_distance_m": 0.218,
+    "rear_distance_m": 0.236,
+    "forward_clear": false,
+    "back_clear": false,
+    "turn_clear": false
+  }
+}

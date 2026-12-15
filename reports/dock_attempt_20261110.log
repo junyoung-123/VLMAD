@@ -1,0 +1,10 @@
+ssh: connect to host 192.0.2.10 port 22: Connection timed out
+CANCEL /undock return_code 0 goals 0
+BEFORE_DOCK irobot_create_msgs.msg.DockStatus(header=std_msgs.msg.Header(stamp=builtin_interfaces.msg.Time(sec=1794278249, nanosec=820123663), frame_id=''), dock_visible=True, is_docked=False) WHEELS irobot_create_msgs.msg.WheelStatus(header=std_msgs.msg.Header(stamp=builtin_interfaces.msg.Time(sec=1794278250, nanosec=38798713), frame_id='base_link'), current_ma_left=0, current_ma_right=0, pwm_left=0, pwm_right=0, wheels_enabled=True)
+DOCK_ACCEPTED
+DOCK_PROGRESS irobot_create_msgs.msg.DockStatus(header=std_msgs.msg.Header(stamp=builtin_interfaces.msg.Time(sec=1794278249, nanosec=820123663), frame_id=''), dock_visible=True, is_docked=False)
+DOCK_PROGRESS irobot_create_msgs.msg.DockStatus(header=std_msgs.msg.Header(stamp=builtin_interfaces.msg.Time(sec=1794278259, nanosec=820035267), frame_id=''), dock_visible=False, is_docked=False)
+DOCK_PROGRESS irobot_create_msgs.msg.DockStatus(header=std_msgs.msg.Header(stamp=builtin_interfaces.msg.Time(sec=1794278269, nanosec=820082215), frame_id=''), dock_visible=True, is_docked=False)
+DOCK_RESULT 4 irobot_create_msgs.action.Dock_Result(is_docked=True)
+FINAL_DOCK irobot_create_msgs.msg.DockStatus(header=std_msgs.msg.Header(stamp=builtin_interfaces.msg.Time(sec=1794278283, nanosec=820003174), frame_id=''), dock_visible=False, is_docked=True)
+DOCK_SENSOR_CONFIRMED
