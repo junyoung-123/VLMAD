@@ -10,7 +10,7 @@
 ![ROS 2 Jazzy](https://img.shields.io/badge/ROS%202-Jazzy-22314E?logo=ros)
 ![Jetson Orin Nano](https://img.shields.io/badge/Jetson-Orin%20Nano%208GB-76B900?logo=nvidia&logoColor=white)
 ![Qwen3-VL-4B](https://img.shields.io/badge/VLM-Qwen3--VL--4B%20(llama.cpp%20CUDA)-6E40C9)
-![Python](https://img.shields.io/badge/Python-3.10-3776AB?logo=python&logoColor=white)
+![Python](https://img.shields.io/badge/Python-3-3776AB?logo=python&logoColor=white)
 ![PyQt5](https://img.shields.io/badge/UI-PyQt5-41CD52?logo=qt&logoColor=white)
 
 <img src="docs/map_route_demo.png" width="720"><br>
@@ -185,14 +185,14 @@ flowchart TD
 |---|---|---|
 | 물체 찾기 속도 | **27 s → 4~5 s** | CPU → CUDA 전환 |
 | 모델 선택 | 4B grounding **10/10**, 빈 장면 오탐 0 | 2B는 9/10 |
-| 채팅 명령 | 기본 **211/211** · 처음 보는 문장 **39/40** · 외부 평가자 문장 **386/387** | 주행 없는 파이프라인 시험 |
-| 지도 터치 이동 | 목표 **0.02~0.07 m** 이내 도착 | 실제 로봇 |
+| 채팅 명령 | 기본 **211/211** · 처음 보는 문장 **39/40** · 별도 AI 에이전트가 만든 문장 **386/387** | 주행 없는 파이프라인 시험 |
+| 지도 터치 이동 | 목표까지 **0.02~0.26 m**에서 도착 판정 (확인한 도착 기록 6회) | 실제 로봇 |
 | 도킹 버튼 | 도크 앞까지 이동해서 **도킹 성공** | 실제 로봇 |
 | 위치 복구 | 18°·25 cm 틀어진 상태에서 **2 cm·0°**로 복구 (0.21 s) | 실제 스캔 |
 | 언도킹 회전 보정 | 7.5° 보정, 매칭 **0.48 → 0.93** | 실제 로봇 |
 | 회피 여유 | 장애물-몸체 간격 **3 cm → 0.23 m** | 계획 시뮬레이션 |
 
-> 외부 평가자 문장 387개 중 남은 1개도 위험한 동작 없이 "실행 안 함"으로 끝났습니다(안전한 실패).
+> 387문장은 코드를 보지 않은 별도 AI 에이전트가 만든 세트입니다. 실패 사례를 보고 해석기를 보완하고 기대값 6개에 대안을 추가한 뒤의 결과이며, 남은 1개는 위험한 동작 없이 "실행 안 함"으로 끝났습니다(안전한 실패).
 
 ---
 
