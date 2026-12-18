@@ -13,9 +13,9 @@
 ![Python](https://img.shields.io/badge/Python-3-3776AB?logo=python&logoColor=white)
 ![PyQt5](https://img.shields.io/badge/UI-PyQt5-41CD52?logo=qt&logoColor=white)
 
-<img src="docs/map_route_demo.png" width="720"><br>
-<sub>정합된 사무실 지도 위에서 A*로 계획한 경로. 초록 원은 도크에 있는 로봇, 빨간 점은 목표, 노란 선은 경로입니다.<br>
-UI 캡처가 아니라, 같은 경로 계획 코드(<code>nano_app/map_goto.py</code>)로 PC에서 그린 그림입니다.</sub>
+<img src="docs/demo_vlm.gif" width="800"><br>
+<sub>실제 Nano 화면 녹화(3배속). "앞에 뭐가 보여?" → Nano 안의 VLM이 "붉은색 소화기와 검정색 문"이라고 답함 → "소화기 앞까지 가" → 카메라로 소화기를 찾아 LiDAR 안전 거리에서 정지.<br>
+회사 내부가 찍혀서 카메라 화면은 블러 처리하고 소화기·도크만 선명하게 남겼습니다. 더 많은 영상은 <a href="#데모-영상">데모 영상</a>에 있습니다.</sub>
 
 </div>
 
@@ -23,6 +23,7 @@ UI 캡처가 아니라, 같은 경로 계획 코드(<code>nano_app/map_goto.py</
 
 ## 목차
 - [한눈에 보기](#한눈에-보기)
+- [데모 영상](#데모-영상)
 - [시스템 구조](#시스템-구조)
 - [핵심 설계 원칙](#핵심-설계-원칙)
 - [주요 기능](#주요-기능)
@@ -47,6 +48,29 @@ UI 캡처가 아니라, 같은 경로 계획 코드(<code>nano_app/map_goto.py</
 |:---:|:---:|:---:|
 | <img src="docs/office_map_3dgs.png" width="280"> | <img src="docs/lidar_slam_map.png" width="150"> | <img src="docs/robot_camera_lowview.jpg" width="280"> |
 | 경로 계획용 가구 형상 | 위치 추정용 벽 | LiDAR(19 cm)보다 낮은 의자 다리 |
+
+<div align="center">
+<img src="docs/map_route_demo.png" width="640"><br>
+<sub>정합된 지도 위 A* 경로. 초록 원은 도크의 로봇, 빨간 점은 목표, 노란 선은 경로입니다. 같은 경로 계획 코드(<code>nano_app/map_goto.py</code>)로 PC에서 그린 그림입니다.</sub>
+</div>
+
+---
+
+## 데모 영상
+
+5분 동안 끊지 않고 녹화한 실제 Nano 화면입니다. 언도킹 → 채팅 명령 → 지도 목표 주행 → VLM 질문과 물체 접근 → 지도 기반 도킹까지 한 번에 진행했습니다.
+
+| 지도 목표 주행 (6배속) | 지도 기반 도킹 (8배속) |
+|:---:|:---:|
+| <img src="docs/demo_ad.gif" width="420"> | <img src="docs/demo_dock.gif" width="420"> |
+| 지도를 터치하면 A* 경로를 짜고, 회전 공간이 없으면 물러서서 다시 경로를 짭니다 | 도킹 버튼 → 지도로 도크 앞까지 이동 → 회피 1회 → 목표까지 0.03 m → Create3 도킹 완료 |
+
+<img src="docs/gpu_usage.png" width="820">
+
+같은 녹화 중 1초마다 기록한 Nano GPU 사용률입니다. VLM이 장면을 이해하고 물체를 찾는 구간에서만 99%까지 올라갑니다. 모델이 로봇에 실린 Nano 안에서 돈다는 근거입니다.
+
+- 전체 영상(원래 속도, 5분): [docs/demo_full.mp4](docs/demo_full.mp4)
+- 전체 영상(2배속, 2분 30초): [docs/demo_full_2x.mp4](docs/demo_full_2x.mp4)
 
 ---
 
@@ -238,7 +262,7 @@ VLMAD/
 │   └── eval/                    # 주행 없는 평가 하네스 (mock gateway, 홀드아웃 세트)
 ├── tests/                 # 단위 테스트
 ├── reports/               # 벤치마크 · 평가 결과
-└── docs/                  # README 이미지
+└── docs/                  # README 이미지 · 데모 영상 (카메라 블러 처리)
 ```
 
 ---
