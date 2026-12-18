@@ -71,6 +71,8 @@
 
 - 전체 영상(원래 속도, 5분): [docs/demo_full.mp4](docs/demo_full.mp4)
 - 전체 영상(2배속, 2분 30초): [docs/demo_full_2x.mp4](docs/demo_full_2x.mp4)
+- 원본(블러 없음, 1920x1200, 12월 18일 5분): [docs/raw/original_20261218_full.mp4](docs/raw/original_20261218_full.mp4)
+- 원본(블러 없음, 1920x1200, 12월 17일 3분 44초): [docs/raw/original_20261217_full.mp4](docs/raw/original_20261217_full.mp4)
 
 ---
 
